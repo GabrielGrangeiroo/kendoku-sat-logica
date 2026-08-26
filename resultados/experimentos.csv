@@ -1,0 +1,6 @@
+N,variaveis,clausulas,resultado,tempo_solver_simples_s
+3,36,129,SAT,0.000344
+4,88,392,SAT,0.002067
+5,165,915,SAT,0.006304
+6,308,1930,SAT,0.027766
+7,469,3507,SAT,0.068884
